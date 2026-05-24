@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afrin Nisha | AI & ML Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Afrin Nisha, an AI & Machine Learning student at Galgotias University. Passionate about intelligent systems, modern technologies, and impactful innovation.">
+    <meta name="keywords" content="Afrin Nisha, AI Developer, Machine Learning, Portfolio, Galgotias University, Web Developer, Student">
+    <meta name="author" content="Afrin Nisha">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Afrin Nisha | AI & ML Developer Portfolio">
+    <meta property="og:description" content="AI & Machine Learning Student at Galgotias University building intelligent systems and modern digital experiences.">
+    <meta property="og:image" content="assets/dev_portfolio_1779603703910.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://api.fontshare.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@300,400,500,700,900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+    <!-- Custom Cursor Glow -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-dot"></span>
+                afrin.nisha
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#journey" class="nav-link" data-section="journey">Journey</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+                    <i class="fa-regular fa-moon icon-dark"></i>
+                    <i class="fa-regular fa-sun icon-light" style="display: none;"></i>
+                </button>
+                
+                <!-- Resume Button -->
+                <a href="#contact" class="btn-resume-download" id="resume-btn">
+                    <span>Resume</span>
+                    <i class="fa-solid fa-arrow-down-long"></i>
+                </a>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="home" class="hero-section">
+            <canvas id="particle-canvas" class="particle-canvas"></canvas>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="availability-badge">
+                            <span class="pulse-dot"></span>
+                            Open to internships & collaborations
+                        </span>
+                    </div>
+                    
+                    <h1 class="hero-title reveal-text">
+                        I BUILD <span class="gradient-text">AI-POWERED</span> DIGITAL EXPERIENCES THAT SOLVE REAL PROBLEMS.
+                    </h1>
+                    
+                    <p class="hero-subtitle reveal-subtext">
+                        AI & Machine Learning Student at Galgotias University passionate about intelligent systems, modern technologies, and impactful innovation.
+                    </p>
+                    
+                    <div class="hero-actions reveal-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Contact Me</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <!-- Modern Morphing Futuristic AI Shape -->
+                    <div class="ai-orb-container">
+                        <div class="ai-orb">
+                            <div class="orb-inner"></div>
+                            <div class="orb-ring ring-1"></div>
+                            <div class="orb-ring ring-2"></div>
+                            <div class="orb-ring ring-3"></div>
+                        </div>
+                        <div class="orb-glowing-dots">
+                            <span class="dot-1"></span>
+                            <span class="dot-2"></span>
+                            <span class="dot-3"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-down-hint">
+                <span>SCROLL DOWN</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT SECTION -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Who I Am</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <p class="lead-text">
+                            Afrin Nisha is an aspiring AI & ML developer currently pursuing studies at Galgotias University. Passionate about building intelligent systems, modern web experiences, and impactful technology solutions.
+                        </p>
+                        <p class="body-text">
+                            My focus lies at the intersection of algorithm engineering and beautiful web interfaces. I believe that advanced models are only as good as the experiences that make them accessible. I am always exploring new frameworks, models, and tools to construct smarter, more intuitive software products.
+                        </p>
+                        
+                        <div class="interest-tags">
+                            <span class="interest-tag"><i class="fa-solid fa-brain"></i> Machine Learning</span>
+                            <span class="interest-tag"><i class="fa-solid fa-sparkles"></i> Generative AI</span>
+                            <span class="interest-tag"><i class="fa-solid fa-comments"></i> NLP</span>
+                            <span class="interest-tag"><i class="fa-solid fa-chart-line"></i> Data Science</span>
+                            <span class="interest-tag"><i class="fa-solid fa-lightbulb"></i> Creative Problem Solving</span>
+                        </div>
+                    </div>
+
+                    <div class="about-cards-container">
+                        <!-- Education Card -->
+                        <div class="about-card education-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3>Education</h3>
+                                <p class="institution">Galgotias University</p>
+                                <p class="degree">B.Tech in Computer Science Engineering</p>
+                                <p class="spec">Specialization in AI & Machine Learning</p>
+                                <p class="timeline"><i class="fa-regular fa-calendar-days"></i> 2023 - Present</p>
+                            </div>
+                        </div>
+
+                        <!-- Brief Info Card -->
+                        <div class="about-card highlight-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3>Developer Profile</h3>
+                                <p class="profile-desc">Designing data-driven algorithms and interactive dashboards. Deeply interested in model fine-tuning and natural language processing applications.</p>
+                                <div class="quick-stats">
+                                    <div class="q-stat">
+                                        <span class="stat-num">10+</span>
+                                        <span class="stat-label">Projects Built</span>
+                                    </div>
+                                    <div class="q-stat">
+                                        <span class="stat-num">5+</span>
+                                        <span class="stat-label">Certifications</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SKILLS SECTION -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">My Capabilities</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- AI / ML Card -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-brain category-icon"></i>
+                            <h3>AI & Machine Learning</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span>Python & ML Algorithms</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="90%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Deep Learning (TensorFlow)</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="75%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Natural Language Processing (NLP)</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="80%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Computer Vision (OpenCV)</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="70%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Scikit-learn / NumPy / Pandas</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="85%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Programming Card -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-terminal category-icon"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="95%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Java</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="80%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>SQL</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="85%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>JavaScript (ES6+)</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="75%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>C Programming</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="70%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Web Development Card -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-laptop-code category-icon"></i>
+                            <h3>Web Development</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span>HTML5 & CSS3 (Vanilla)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="90%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>React.js</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="80%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Node.js / Express</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="70%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Tailwind CSS</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="85%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools & Frameworks Card -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-screwdriver-wrench category-icon"></i>
+                            <h3>Tools & Design</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-info">
+                                    <span>GitHub / Git</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="85%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>VS Code & Jupyter Notebooks</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="90%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Figma & Canva</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="80%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info">
+                                    <span>Firebase / Databases</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar-container"><div class="skill-bar" data-width="75%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PROJECTS SECTION -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Featured Works</span>
+                    <h2 class="section-title">Intelligent Projects</h2>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1: AI Chatbot Assistant -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-wrapper">
+                            <img src="assets/chatbot_assistant_1779603308384.png" alt="AI Chatbot Assistant" class="project-img" loading="lazy">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-btn demo-btn" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">AI / NLP</span>
+                            <h3>AI Chatbot Assistant</h3>
+                            <p class="project-description">
+                                AI-powered conversational chatbot using Natural Language Processing and Python to process contextual conversations.
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>NLP</span>
+                                <span>TensorFlow</span>
+                                <span>NLTK</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+                                <a href="#" class="project-link demo-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Face Detection System -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-wrapper">
+                            <img src="assets/face_detection_1779603325772.png" alt="Face Detection System" class="project-img" loading="lazy">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-btn demo-btn" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Computer Vision</span>
+                            <h3>Face Detection System</h3>
+                            <p class="project-description">
+                                Real-time face detection system using OpenCV and deep computer vision architectures for live streams.
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>OpenCV</span>
+                                <span>Deep Learning</span>
+                                <span>Haar Cascades</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+                                <a href="#" class="project-link demo-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Student Performance Predictor -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-wrapper">
+                            <img src="assets/perf_predictor_1779603375981.png" alt="Student Performance Predictor" class="project-img" loading="lazy">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-btn demo-btn" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Machine Learning</span>
+                            <h3>Student Performance Predictor</h3>
+                            <p class="project-description">
+                                Machine learning model predicting academic grades based on study habits, historical data, and engagement.
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Scikit-learn</span>
+                                <span>Pandas</span>
+                                <span>Matplotlib</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+                                <a href="#" class="project-link demo-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: AI Resume Analyzer -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-wrapper">
+                            <img src="assets/resume_analyzer_1779603429764.png" alt="AI Resume Analyzer" class="project-img" loading="lazy">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-btn demo-btn" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">NLP / Generative AI</span>
+                            <h3>AI Resume Analyzer</h3>
+                            <p class="project-description">
+                                Smart resume screening and keyword analysis platform checking ATS compatibility using AI parsing.
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Spacy</span>
+                                <span>Streamlit</span>
+                                <span>NLP</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+                                <a href="#" class="project-link demo-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Developer Portfolio Website -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-wrapper">
+                            <img src="assets/dev_portfolio_1779603703910.png" alt="Developer Portfolio Website" class="project-img" loading="lazy">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-btn demo-btn" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Web Development</span>
+                            <h3>Developer Portfolio Website</h3>
+                            <p class="project-description">
+                                Modern, premium, responsive developer portfolio featuring glassmorphic designs and particle animations.
+                            </p>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>Vanilla JS</span>
+                                <span>Glassmorphism</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+                                <a href="#" class="project-link demo-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 6: Sentiment Analysis Tool -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-wrapper">
+                            <img src="assets/sentiment_analyzer_1779603722307.png" alt="Sentiment Analysis Tool" class="project-img" loading="lazy">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-btn demo-btn" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">NLP</span>
+                            <h3>Sentiment Analysis Tool</h3>
+                            <p class="project-description">
+                                NLP-based sentiment classifier analyzing social media text data and outputting emotional metrics.
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>NLP</span>
+                                <span>LSTM</span>
+                                <span>Keras</span>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+                                <a href="#" class="project-link demo-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. EXPERIENCE / JOURNEY SECTION -->
+        <section id="journey" class="journey-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">My Path</span>
+                    <h2 class="section-title">Learning Journey</h2>
+                </div>
+                
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item scroll-reveal-left">
+                        <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2023 - Present</span>
+                            <h3>B.Tech CSE (AI & ML)</h3>
+                            <p class="timeline-sub">Galgotias University</p>
+                            <p class="timeline-desc">
+                                Pursuing B.Tech, laying strong theoretical foundation in algorithms, databases, discrete mathematics, and specialized AI/ML coursework.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item scroll-reveal-right">
+                        <div class="timeline-dot"><i class="fa-solid fa-certificate"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Late 2023</span>
+                            <h3>AI & ML Certifications</h3>
+                            <p class="timeline-sub">Professional Upskilling</p>
+                            <p class="timeline-desc">
+                                Completed industry certifications in AI Foundations, Python coding, and machine learning models, expanding practical project building skills.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item scroll-reveal-left">
+                        <div class="timeline-dot"><i class="fa-solid fa-users-gear"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2024</span>
+                            <h3>Workshops & Hackathons</h3>
+                            <p class="timeline-sub">Collaborative Innovation</p>
+                            <p class="timeline-desc">
+                                Participated in university hackathons and AI-based bootcamps. Collaborated with teams to build predictive models and automated chatbot services.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item scroll-reveal-right">
+                        <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Present / Future</span>
+                            <h3>Internship Placeholders</h3>
+                            <p class="timeline-sub">Ready for Challenges</p>
+                            <p class="timeline-desc">
+                                Seeking AI/ML research assistant roles or software engineering internships to apply neural networks and NLP to enterprise problems.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 5 -->
+                    <div class="timeline-item scroll-reveal-left">
+                        <div class="timeline-dot"><i class="fa-solid fa-trophy"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Ongoing</span>
+                            <h3>Academic Achievements</h3>
+                            <p class="timeline-sub">Galgotias University Awards</p>
+                            <p class="timeline-desc">
+                                Consistently maintaining top tier academic performance, working on faculty-guided datasets, and presenting research reviews.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. CERTIFICATIONS SECTION -->
+        <section id="certifications" class="certifications-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                </div>
+                
+                <div class="carousel-outer-wrapper">
+                    <button class="carousel-control prev" id="carousel-prev" aria-label="Previous certification"><i class="fa-solid fa-chevron-left"></i></button>
+                    
+                    <div class="carousel-viewport" id="carousel-viewport">
+                        <div class="carousel-track" id="carousel-track">
+                            <!-- Cert 1 -->
+                            <div class="carousel-slide">
+                                <div class="cert-card glass-card">
+                                    <div class="cert-glow"></div>
+                                    <div class="cert-icon-box"><i class="fa-brands fa-microsoft"></i></div>
+                                    <h3>Microsoft AI Fundamentals</h3>
+                                    <p class="cert-issuer">Microsoft Azure</p>
+                                    <p class="cert-details">Core AI workload concepts, computer vision, natural language processing on Azure platforms.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-badge">Verified</span>
+                                        <a href="#" class="cert-verify-link">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Cert 2 -->
+                            <div class="carousel-slide">
+                                <div class="cert-card glass-card">
+                                    <div class="cert-glow"></div>
+                                    <div class="cert-icon-box"><i class="fa-solid fa-cloud"></i></div>
+                                    <h3>Azure Fundamentals</h3>
+                                    <p class="cert-issuer">Microsoft Azure</p>
+                                    <p class="cert-details">Cloud computing architectures, core Azure services, cloud governance, security models, and compliance.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-badge">Verified</span>
+                                        <a href="#" class="cert-verify-link">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Cert 3 -->
+                            <div class="carousel-slide">
+                                <div class="cert-card glass-card">
+                                    <div class="cert-glow"></div>
+                                    <div class="cert-icon-box"><i class="fa-brands fa-github-alt"></i></div>
+                                    <h3>GitHub Foundations</h3>
+                                    <p class="cert-issuer">GitHub Inc.</p>
+                                    <p class="cert-details">Git version control fundamentals, repository setups, project collaborations, actions, and security mechanisms.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-badge">Verified</span>
+                                        <a href="#" class="cert-verify-link">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Cert 4 -->
+                            <div class="carousel-slide">
+                                <div class="cert-card glass-card">
+                                    <div class="cert-glow"></div>
+                                    <div class="cert-icon-box"><i class="fa-brands fa-python"></i></div>
+                                    <h3>Python Certification</h3>
+                                    <p class="cert-issuer">PCEP / PCAP Institute</p>
+                                    <p class="cert-details">Data structures, complex loop conditions, object-oriented concepts, math libraries, and procedural logic.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-badge">Verified</span>
+                                        <a href="#" class="cert-verify-link">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Cert 5 -->
+                            <div class="carousel-slide">
+                                <div class="cert-card glass-card">
+                                    <div class="cert-glow"></div>
+                                    <div class="cert-icon-box"><i class="fa-solid fa-gears"></i></div>
+                                    <h3>Machine Learning</h3>
+                                    <p class="cert-issuer">Stanford / DeepLearning.AI</p>
+                                    <p class="cert-details">Supervised regression, neural structures, unsupervised clustering algorithms, and system designs.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-badge">Verified</span>
+                                        <a href="#" class="cert-verify-link">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="carousel-control next" id="carousel-next" aria-label="Next certification"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                <div class="carousel-indicators" id="carousel-indicators">
+                    <!-- Dynamic indicators injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. ACHIEVEMENTS SECTION -->
+        <section id="achievements" class="achievements-section">
+            <div class="container">
+                <div class="achievements-grid">
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon"><i class="fa-solid fa-code-fork"></i></div>
+                        <div class="stat-value" data-target="10">0</div>
+                        <div class="stat-plus">+</div>
+                        <h3>Projects Built</h3>
+                        <p>Academic prototypes, open-source utilities, and algorithmic deployments.</p>
+                    </div>
+
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+                        <div class="stat-display-value">AI/ML</div>
+                        <h3>Enthusiast</h3>
+                        <p>Dedicated learner of deep learning pipelines, generative algorithms, and data parsing.</p>
+                    </div>
+
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon"><i class="fa-solid fa-globe"></i></div>
+                        <div class="stat-display-value">Open Source</div>
+                        <h3>Active Learner</h3>
+                        <p>Leveraging community toolsets, contributing back, and learning in public channels.</p>
+                    </div>
+
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon"><i class="fa-solid fa-compass"></i></div>
+                        <div class="stat-display-value">Tech</div>
+                        <h3>Explorer</h3>
+                        <p>Diving into web architectures, cloud resources, database engines, and design environments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. CONTACT SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <span class="section-tag">Let's Connect</span>
+                        <h2 class="contact-heading">LET’S BUILD SOMETHING INTELLIGENT TOGETHER.</h2>
+                        <p class="contact-subtext">
+                            I am actively seeking internship opportunities, freelance design collaborations, and machine learning projects. If you have an idea or position, let's chat.
+                        </p>
+                        
+                        <div class="contact-details-list">
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Email Me</span>
+                                    <a href="mailto:afrinnisha.dev@gmail.com" class="detail-value">afrinnisha.dev@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Based In</span>
+                                    <span class="detail-value">Greater Noida, UP, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-container">
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link-btn" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link-btn" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link-btn" aria-label="Instagram Profile"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel glass-card">
+                        <form id="contact-form" class="contact-form" action="#" method="POST">
+                            <div class="form-row">
+                                <div class="input-group">
+                                    <input type="text" id="name" name="name" required placeholder=" ">
+                                    <label for="name">Your Name</label>
+                                    <span class="bar-line"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="input-group">
+                                    <input type="email" id="email" name="email" required placeholder=" ">
+                                    <label for="email">Your Email</label>
+                                    <span class="bar-line"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="input-group">
+                                    <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                                    <label for="message">Your Message</label>
+                                    <span class="bar-line"></span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-submit" id="submit-btn">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+
+                            <!-- Form Status Message -->
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 9. FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">afrin.nisha</a>
+                <p class="footer-tagline">AI & ML Developer | Crafting Intelligent Solutions</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#journey">Journey</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Afrin Nisha. All rights reserved. Designed with precision & elegance.</p>
+                <div class="footer-socials">
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
